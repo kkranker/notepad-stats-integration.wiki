@@ -1,12 +1,3 @@
-# Welcome 
-This is project that contains some instructions and a few required files for integrating Notepad++ with Stata and other statistics programs (SAS, Python, Stat-Transfer, etc).
-
-by Keith Kranker
-
-*This code was originally posted on [code.google.com](https://code.google.com); I moved the code to [Bitbucket.com](https://bitbucket.org/keithk/notepad-stats-integration) after Google Code shut down; then I moved it to Github after Bitbucket stopped hosting Mercurial pages. 
-
-# How to integrate Notepad++ and Stata usisng Autoit scripts. 
-
 ## Introduction 
 
 [Notepad++](http://notepad-plus-plus.org) is currently my favorite because it is so easy to add literally any computer language or modify how they are displayed. 
@@ -17,6 +8,8 @@ Great! But what's this stuff for? When you are in Notepad++, editing your latest
 
 Note:  If you want to run files in [batch mode](http://www.stata.com/support/faqs/win/batch.html), you don't need to do ANY of this. See my note below.
 
+by Keith Kranker
+
 ## Credits 
 
 This is posted simply to add to [Friedrich Huebler's excellent page](http://huebler.info/2005/20050310_Stata_editor.html) explaining how to pass files into Stata. These are just a few notes on how to (only slightly) tweak the code for use with [Notepad++](http://notepad-plus.sourceforge.net/).  Friedrich Huebler deserves _full credit_ for the code. I simply tweaked the code for this particular application. (after a little time to figure out AutoIt). The only reason worth posting this page is for a few comments.
@@ -24,6 +17,8 @@ This is posted simply to add to [Friedrich Huebler's excellent page](http://hueb
 There was also a  [Statalist post](http://www.hsph.harvard.edu/cgi-bin/lwgate/STATALIST/archives/statalist.0608/date/article-886.html ) from Jeffrey Arnold with some modifications of Huebler's code. The advantage is that the script feeds the commands into Stata via a text file (instead of cutting & pasting it in).  This is the approach I use below.  It also uses an .ini file to control program names.
 
 The programs posted below are mostly composed of a verbatim combination of these scripts.  I give full credit to them for the "heavy lifting."
+
+*This code was originally posted on [code.google.com](https://code.google.com); I moved the code to [Bitbucket.com](https://bitbucket.org/keithk/notepad-stats-integration) after Google Code shut down; then I moved it to Github after Bitbucket stopped hosting Mercurial pages. 
 
 ## Download files 
 
